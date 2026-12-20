@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Rock Paper Scissors Game</title>
-    <link rel="shortcut icon" href="Emojis/scissors-emoji.png" type="image/x-icon">
+    <link rel="shortcut icon" href="scissors-emoji.png" type="image/x-icon">
 
     <style>
         body{
@@ -69,15 +69,15 @@
 
     <button onclick="
         playGame('rock');
-    " class="move-button"><img src="Emojis/rock-emoji.png" class="move-icon"></button>
+    " class="move-button"><img src="rock-emoji.png" class="move-icon"></button>
 
     <button onclick="
         playGame('paper');
-    " class="move-button"><img src="Emojis/paper-emoji.png" class="move-icon"></button>
+    " class="move-button"><img src="paper-emoji.png" class="move-icon"></button>
 
     <button onclick="
         playGame('scissors');
-    " class="move-button"><img src="Emojis/scissors-emoji.png" class="move-icon"></button>
+    " class="move-button"><img src="scissors-emoji.png" class="move-icon"></button>
 
     <p class="js-result result"></p>
     <p class="js-move"></p>
@@ -172,7 +172,7 @@
 
             updateScoreElement();
             document.querySelector('.js-result').innerHTML = result;
-            document.querySelector('.js-move').innerHTML = `You <img src="Emojis/${playerMove}-emoji.png" class="move-icon">  <img src="Emojis/${computerMove}-emoji.png" class="move-icon"> Computer.`;
+            document.querySelector('.js-move').innerHTML = `You <img src="${playerMove}-emoji.png" class="move-icon">  <img src="${computerMove}-emoji.png" class="move-icon"> Computer.`;
 
         }
 
